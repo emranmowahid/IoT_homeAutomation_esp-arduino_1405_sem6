@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main">
+
+      <div class="card">
+        <div class="card-header">
+            <div class="minus card-buttons">
+                <p>-</p>
+            </div>
+
+            <input
+              type="number"
+              class="num"
+              min="0"
+              max="10"
+              value="7"
+              disabled
+            />
+
+            <div class="add card-buttons">
+                <p>+</p>
+            </div>
+        </div>
+
+
+        <img src="/icons/water-pump.svg" alt="Water Pump" class="icon1" />
+        <label class="switch">
+          <input type="checkbox" class="toggle" data-device="water" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+            <div class="minus card-buttons">
+                <p>-</p>
+            </div>
+
+            <input
+              type="number"
+              class="num"
+              min="0"
+              max="10"
+              value="8"
+              disabled
+            />
+
+            <div class="add card-buttons">
+                <p>+</p>
+            </div>
+        </div>
+
+        <img src="/icons/bulb.svg" alt="Light" class="icon1" />
+        <label class="switch">
+          <input type="checkbox" class="toggle" data-device="light" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+            <div class="minus card-buttons">
+                <p>-</p>
+            </div>
+
+            <input
+              type="number"
+              class="num"
+              min="0"
+              max="10"
+              value="4"
+              disabled
+            />
+
+            <div class="add card-buttons">
+                <p>+</p>
+            </div>
+        </div>
+        <img src="/icons/battery.svg" alt="Inverter" class="icon1" />
+        <label class="switch">
+          <input type="checkbox" class="toggle" data-device="inverter" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+            <div class="minus card-buttons">
+                <p>-</p>
+            </div>
+
+            <input
+              type="number"
+              class="num"
+              min="0"
+              max="10"
+              value="2"
+              disabled
+            />
+
+            <div class="add card-buttons">
+                <p>+</p>
+            </div>
+        </div>
+        <img src="/icons/gas.svg" alt="gas" class="icon1" />
+        <label class="switch">
+          <input type="checkbox" class="toggle" data-device="gas"/>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+            <div class="minus card-buttons">
+                <p>-</p>
+            </div>
+
+            <input
+              type="number"
+              class="num"
+              min="0"
+              max="10"
+              value="8"
+              disabled
+            />
+
+            <div class="add card-buttons">
+                <p>+</p>
+            </div>
+        </div>
+        <img src="/icons/alarm.svg" alt="Alarm" class="icon1" />
+        <label class="switch">
+          <input type="checkbox" class="toggle" data-device="alarm" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+    </div>
+
+    <script src="frontend.js"></script>
+  </body>
+</html>

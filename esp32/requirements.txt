@@ -1,0 +1,42 @@
+1. downloadly
+
+1. one twisted wire (60 meters)
+2. three esp32 (center, converter, gas)
+3. two max485 
+4. 30a relay, 10a relay, 10a relay
+5. servo motor
+6. mofesat
+
+
+requirements:
+1. web interface should be in tablet and accessable for everyone
+2. system should be scalable for future additions like camera and more switches
+3. turn on and off water pump using web interface
+4. turn on and off inverter using web interface
+5. verify its on or off currently
+6. turn on night light automatically
+
+setps: 
+	esp32 at center of project
+		1. esp32 directly handle first relay(for waterpump 30A 6pins) becuase it is near of esp32
+		2. another relay(2 relay for inverter 10A single channel) is 20m far from esp32(center of project) so it use modbus and the esp32 itself as plc
+		then max485 + 2wires as (rs485) + max485 + relay
+		4. esp32 also host a web page, using the network wifi already in home 
+		5. users can access ip of esp32 to access web page 
+		6. users can turn on and off relays using web page
+		7. relays take their power separatly from a battery, only take data from esp32
+		step2:
+			1. install photo resistor in window of tahkaw
+			2. then check if it is dark automatically turn it on
+			3. you can also turn it off at night using tablet
+	
+	rs485 is standard like twisted pair
+	rs845 used by modbus model
+	we can convert arduino wire to rs845 using a module
+	we use modbus model or knx module, becuase sensors are  far from esp32
+	
+
+
+
+
+	
